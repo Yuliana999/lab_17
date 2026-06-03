@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* хедер з меню */
+header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+
+/* навігація - горизонтальна */
+nav {
+    display: flex;
+}
+
+nav a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+nav a:hover {
+    background-color: #f0f0f0;
+}
+
+/* бургер кнопка - прихована на десктопі */
+.burger-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 12px 15px;
+}
+
+/* основний текст сторінки */
+.content {
+    padding: 20px;
+    max-width: 900px;
+}
+
+.content p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-size: 15px;
+    text-indent: 30px;
+    color: #333;
+}
+
+/* адаптивність для маленьких екранів */
+@media (max-width: 400px) {
+    .burger-btn {
+        display: block;
+    }
+
+    /* ховаємо меню за замовчуванням */
+    nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        border: 1px solid #ddd;
+        z-index: 10;
+    }
+
+    /* клас open - показуємо меню */
+    nav.open {
+        display: flex;
+    }
+
+    nav a {
+        border-bottom: 1px solid #eee;
+        padding: 14px 20px;
+    }
+}

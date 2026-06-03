@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f9f9f9;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* рядок з двома списками */
+.selects-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+select {
+    padding: 6px 10px;
+    font-size: 14px;
+    border: 1px solid #aaa;
+    cursor: pointer;
+}
+
+/* результат */
+p {
+    font-size: 15px;
+    color: #333;
+}
